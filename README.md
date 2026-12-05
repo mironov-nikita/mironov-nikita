@@ -1,8 +1,8 @@
-### Hi, I'm Nikita 👋
+### Hi, I'm Nikita
 
 Python developer from Ukraine. I like algorithms, machine learning and making things that actually work.
 
-Right now I'm building Telegram bots, Google Sheets automation and landing pages for small business. Demo projects will appear here soon.
+Right now I'm building Telegram bots, Google Sheets automation and landing pages for small business. First demo is a booking bot for a beauty salon, more coming.
 
 #### Projects
 
@@ -10,6 +10,7 @@ Right now I'm building Telegram bots, Google Sheets automation and landing pages
 |---|---|
 | [**checkers-engine**](https://github.com/mironov-nikita/checkers-engine) | Russian checkers engine in pure Python: bitboards, alpha-beta, transposition table. You can play against it in the terminal |
 | [**Recommendation_System**](https://github.com/mironov-nikita/Recommendation_System) | Movie recommendations on MovieLens: matrix factorization + BPR, two-tower model. ~50% better than the popularity baseline |
+| [**beauty-salon-bot**](https://github.com/mironov-nikita/beauty-salon-bot) | Telegram bot for booking a haircut or manicure: services, masters, free time, SQLite, admin commands. aiogram 3 |
 
 <details>
 <summary>Smaller ML projects and practice</summary>
