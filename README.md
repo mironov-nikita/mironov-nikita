@@ -1,28 +1,23 @@
 ### Hi, I'm Nikita
 
-Python developer from Ukraine. I like algorithms, machine learning and making things that actually work.
+Python developer from Ukraine. I like algorithms, ml and making things that actually work. Now doing telegram bots, google sheets automation and landing pages for small business.
 
-Right now I'm building Telegram bots, Google Sheets automation and landing pages for small business. First demo is a booking bot for a beauty salon, more coming.
+Projects
 
-#### Projects
-
-| | |
-|---|---|
-| [**checkers-engine**](https://github.com/mironov-nikita/checkers-engine) | Russian checkers engine in pure Python: bitboards, alpha-beta, transposition table. You can play against it in the terminal |
-| [**Recommendation_System**](https://github.com/mironov-nikita/Recommendation_System) | Movie recommendations on MovieLens: matrix factorization + BPR, two-tower model. ~50% better than the popularity baseline |
-| [**beauty-salon-bot**](https://github.com/mironov-nikita/beauty-salon-bot) | Telegram bot for booking a haircut or manicure: services, masters, free time, SQLite, admin commands. aiogram 3 |
+- [checkers-engine](https://github.com/mironov-nikita/checkers-engine) russian checkers engine in pure python (bitboards, alpha-beta, transposition table), you can play against it in terminal
+- [Recommendation_System](https://github.com/mironov-nikita/Recommendation_System) movie recommendations on MovieLens, matrix factorization + BPR, ~50% better than popularity baseline
+- [beauty-salon-bot](https://github.com/mironov-nikita/beauty-salon-bot) telegram bot for booking a haircut or manicure, aiogram 3 + sqlite
+- [sheets-orders](https://github.com/mironov-nikita/sheets-orders) small crm in google sheets, orders, stock, reports, telegram notifications
 
 <details>
-<summary>Smaller ML projects and practice</summary>
+<summary>smaller ml projects and practice</summary>
 
-- [spam-classifier](https://github.com/mironov-nikita/spam-classifier) - SMS spam detection, TF-IDF + PyTorch
-- [house-prices-pytorch](https://github.com/mironov-nikita/house-prices-pytorch) - Kaggle House Prices
-- [titanic-pytorch](https://github.com/mironov-nikita/titanic-pytorch) - Kaggle Titanic
-- [tic-tac-toe](https://github.com/mironov-nikita/tic-tac-toe) - a bot that learns by playing against itself
-- [leetcode-solutions](https://github.com/mironov-nikita/leetcode-solutions) - Python and C++
+- [spam-classifier](https://github.com/mironov-nikita/spam-classifier) sms spam, tf-idf + pytorch
+- [house-prices-pytorch](https://github.com/mironov-nikita/house-prices-pytorch) kaggle house prices
+- [titanic-pytorch](https://github.com/mironov-nikita/titanic-pytorch) kaggle titanic
+- [tic-tac-toe](https://github.com/mironov-nikita/tic-tac-toe) bot that learns by playing against itself
+- [leetcode-solutions](https://github.com/mironov-nikita/leetcode-solutions) python and c++
 
 </details>
 
-#### Stack
-
-Python · PyTorch · pandas · scikit-learn · C++ · Git
+python, pytorch, pandas, scikit-learn, aiogram, apps script, c++, git
