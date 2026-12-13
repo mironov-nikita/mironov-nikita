@@ -12,10 +12,7 @@ Projects
 <details>
 <summary>smaller ml projects and practice</summary>
 
-- spam-classifier - sms spam, tf-idf + pytorch
-- house-prices-pytorch - kaggle house prices
-- titanic-pytorch - kaggle titanic
-- tic-tac-toe - bot that learns by playing against itself
+- ml-projects - spam classifier, titanic, house prices, tic-tac-toe bot
 - leetcode-solutions - python and c++
 
 </details>
